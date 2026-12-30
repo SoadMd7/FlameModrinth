@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101014">
+  <title>FlameMods - Minecraft Mods</title>
+  <meta name="description" content="Discover Minecraft mods, plugins, shaders and resource packs on FlameMods.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">🔥 FlameMods</a>
+
+  <nav>
+    <a href="#discover">Discover</a>
+    <a href="#categories">Categories</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <div class="nav-actions">
+    <button id="themeBtn" class="icon-btn" aria-label="Toggle theme">☀</button>
+    <a href="#upload" class="upload-btn">Upload</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <span class="tag">🔥 THE MINECRAFT COMMUNITY</span>
+      <h1>Discover your next<br><span>adventure.</span></h1>
+      <p>Explore Minecraft mods, plugins, shaders and resource packs.</p>
+
+      <div class="search-box">
+        <span>⌕</span>
+        <input id="searchInput" type="search"
+          placeholder="Search mods, plugins, shaders...">
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="hero-stats">
+        <span>🚀 Community projects</span>
+        <span>🎮 Minecraft Java</span>
+        <span>💎 Free discovery</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="categories" id="categories">
+    <div class="section-heading">
+      <h2>Explore categories</h2>
+      <p>Find what you need.</p>
+    </div>
+
+    <div class="category-grid">
+      <button class="category active" data-category="All">🌎 All Projects</button>
+      <button class="category" data-category="Mods">🧩 Mods</button>
+      <button class="category" data-category="Plugins">🔌 Plugins</button>
+      <button class="category" data-category="Shaders">✨ Shaders</button>
+      <button class="category" data-category="Resource Packs">🎨 Resource Packs</button>
+      <button class="category" data-category="Modpacks">📦 Modpacks</button>
+    </div>
+  </section>
+
+  <section class="projects" id="discover">
+    <div class="section-heading project-heading">
+      <div>
+        <h2>Discover Projects</h2>
+        <p>Explore community favorites.</p>
+      </div>
+      <select id="sortSelect" aria-label="Sort projects">
+        <option value="featured">Featured</option>
+        <option value="name">Name A-Z</option>
+      </select>
+    </div>
+
+    <div id="projectGrid" class="project-grid"></div>
+    <p id="emptyMessage" class="empty" hidden>No projects found.</p>
+  </section>
+
+  <section class="upload-section" id="upload">
+    <h2>Have a project?</h2>
+    <p>Share your Minecraft creation with the FlameMods community.</p>
+    <a href="mailto:admin@flamemods.example" class="upload-btn">Submit a Project</a>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About FlameMods</h2>
+    <p>FlameMods is a community project for discovering Minecraft creations.</p>
+  </section>
+</main>
+
+<footer>
+  <a href="#" class="logo">🔥 FlameMods</a>
+  <p>Made for Minecraft creators.</p>
+  <p>© 2026 FlameMods. All rights reserved.</p>
+</footer>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-content">
+    <button id="closeModal" class="close-btn">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
