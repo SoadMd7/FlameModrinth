@@ -1,0 +1,120 @@
+
+.details-container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 45px 6%;
+  min-height: 70vh;
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+.back-link:hover { color: var(--accent); }
+
+.details-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 30px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+}
+
+.details-icon {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 18px;
+  background: var(--surface2);
+}
+
+.details-header h1 {
+  font-size: clamp(26px, 5vw, 42px);
+  overflow-wrap: anywhere;
+}
+
+.details-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.details-stats div {
+  padding: 20px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.details-stats strong,
+.details-stats span {
+  display: block;
+}
+
+.details-stats strong { font-size: 23px; }
+.details-stats span { color: var(--muted); font-size: 13px; }
+
+.details-section {
+  margin: 22px 0;
+  padding: 25px;
+  border-radius: 13px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.details-section h2 { margin-bottom: 15px; }
+.details-section h3 { margin-top: 22px; }
+
+.details-section p {
+  color: var(--muted);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 12px;
+}
+
+.tag-list span {
+  padding: 7px 12px;
+  border-radius: 7px;
+  background: var(--surface2);
+  font-size: 13px;
+}
+
+.version-card {
+  padding: 17px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.version-card:last-child { border-bottom: none; }
+
+.version-card h3 { margin: 0 0 5px; }
+.version-card p { font-size: 13px; }
+
+.download-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 9px 16px;
+  background: var(--accent);
+  color: white !important;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+#sourceLink { color: var(--accent); }
+
+@media(max-width: 500px) {
+  .details-header { padding: 18px; gap: 14px; }
+  .details-icon { width: 70px; height: 70px; }
+  .details-stats div { padding: 13px; }
+  .details-section { padding: 18px; }
+}
