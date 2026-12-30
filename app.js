@@ -66,6 +66,9 @@ function makeCard(project) {
   card.append(icon, title, description, meta);
 
   card.addEventListener("click", () => {
+  window.location.href =
+    "project.html?id=" + encodeURIComponent(project.project_id);
+});
     const type = project.project_type;
     const slug = project.slug;
 
