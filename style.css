@@ -345,3 +345,15 @@ html, body {
 main, section {
     background-color: transparent;
 }
+/* Remove unwanted black line */
+hr {
+    display: none !important;
+}
+
+body::before,
+body::after,
+main::before,
+main::after {
+    border: none !important;
+    box-shadow: none !important;
+}
